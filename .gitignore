@@ -1,0 +1,21 @@
+.env
+*.log
+
+# Liquibase writes operation reports here (see liquibase.reportPath). The
+# generated HTML embeds the JDBC URL/host, so ignore contents but keep the dir.
+scratch/*
+!scratch/.gitkeep
+
+# Belt-and-suspenders: ignore report HTML wherever it lands (e.g. if someone
+# runs without liquibase.reportPath set)
+*-report-*.html
+
+# BTEQ debug scripts and demo scratch output
+bteq-debug-*.bteq
+bteq_demo*
+
+# Local Liquibase tool state (machine-specific absolute paths)
+.liquibase/
+
+# Internal sales playbook — contains customer-confidential info, keep local only
+customer-demo-guide.md
